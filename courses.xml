@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<academy>
+    <course>
+        <id>101</id>
+        <title>Full Stack Web Dev</title>
+        <instructor>Jane Doe</instructor>
+        <price>49.99</price>
+    </course>
+    <course>
+        <id>102</id>
+        <title>Data Science Pro</title>
+        <instructor>John Smith</instructor>
+        <price>59.99</price>
+    </course>
+</academy>

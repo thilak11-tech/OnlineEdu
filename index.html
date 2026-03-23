@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTech | Learn Progress Excel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">EduTech</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Master Your Future</h1>
+            <p>High-quality courses taught by industry experts.</p>
+            <a href="#courses" class="btn">Explore Courses</a>
+        </div>
+    </section>
+
+    <section id="courses" class="container">
+        <h2>Our Featured Courses</h2>
+        <div class="course-grid">
+            <div class="course-card">
+                <img src="https://via.placeholder.com/300x150" alt="Web Dev">
+                <div class="card-body">
+                    <h3>Full Stack Web Dev</h3>
+                    <p>Instructor: Jane Doe</p>
+                    <p class="price">$49.99</p>
+                    <p class="rating">⭐⭐⭐⭐☆ (4.5)</p>
+                    <button class="btn" onclick="alert('Course: 12 Weeks of HTML, CSS, JS & Node')">View Details</button>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="https://via.placeholder.com/300x150" alt="Data Science">
+                <div class="card-body">
+                    <h3>Data Science Pro</h3>
+                    <p>Instructor: John Smith</p>
+                    <p class="price">$59.99</p>
+                    <p class="rating">⭐⭐⭐⭐⭐ (5.0)</p>
+                    <button class="btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="container bg-light">
+        <h2>Join Our Community</h2>
+        <form id="regForm" class="auth-form">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="password" id="pass" placeholder="Password" required>
+            <input type="password" id="confirmPass" placeholder="Confirm Password" required>
+            <button type="submit" class="btn">Submit Registration</button>
+            <p id="msg"></p>
+        </form>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-wrapper">
+            <div class="info">
+                <p>📍 123 Education Lane, Tech City</p>
+                <p>📧 support@edutech.com</p>
+                <p>📞 +1 234 567 890</p>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <textarea placeholder="Inquiry details"></textarea>
+                <button type="button" class="btn">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EduTech Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
